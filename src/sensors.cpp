@@ -143,7 +143,7 @@ namespace Sensors {
             return false;
         }
         Serial.println(F("[OK]  MPU-6050"));
-        return false;
+        return true;
     }
 
     void update() {
