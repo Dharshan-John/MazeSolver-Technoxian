@@ -28,7 +28,8 @@ namespace floodfill {
      * @return Best Direction to move next
      */
     robot::Direction suggestBestDirection(int currentX, int currentY,
-                                          robot::Direction heading);
+                                          robot::Direction heading,
+                                          bool isSpeedRun = false);
 
     /**
      * @brief Same as runFloodFill() but seeds from the start cell (0,0).

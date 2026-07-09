@@ -5,8 +5,8 @@
 
 namespace Encoders {
     void initEncoders();
-    int16_t getLeftEncoderCount();
-    int16_t getRightEncoderCount();
+    int32_t getLeftEncoderCount();
+    int32_t getRightEncoderCount();
     void resetEncoders();
 }
 
